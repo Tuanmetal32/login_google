@@ -1,0 +1,18 @@
+[package]
+name = "google-login"
+version = "0.1.0"
+edition = "2024"
+description = "Sign in to Google in a system webview and get the session cookies back"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/Tuanmetal32/login_google"
+readme = "README.md"
+
+[dependencies]
+anyhow = "1.0"
+tao = "0.37.1"
+wry = "0.57.0"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+sha1 = "0.10.7"
+url = "2.5"
+
